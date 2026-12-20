@@ -30,6 +30,7 @@ Welcome to the AI-Toolbox! This repository contains a curated list of 20 AI-base
 - [Fotor](https://www.fotor.com)
 - [Pictory](https://pictory.ai)
 - [DeepDream Generator](https://deepdreamgenerator.com)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## How to Use 
 1. **Clone the repository**: `git clone https://github.com/Rehaan777/AI-Toolbox.git`
